@@ -1,0 +1,8 @@
+{
+  "name": "Convertitore 12V",
+  "short_name": "12V",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "theme_color": "#121212",
+  "background_color": "#121212"
+}
